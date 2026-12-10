@@ -1,0 +1,5 @@
+yt-dlp[default,deno]
+faster-whisper==1.2.1
+av==18.1.1
+ollama
+pydantic>=2.12.5,<3.0.0
