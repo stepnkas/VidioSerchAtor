@@ -19,5 +19,5 @@
 - Sentence Transformers
 - Yargy
 - FAISS
-- SQLite
-- LLM
+- MSSQL
+- LLM qwen3.5:4b
